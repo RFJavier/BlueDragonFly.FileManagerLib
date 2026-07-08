@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BlueDragonFly.Storage.Core/BlueDragonFly.Storage.Core.csproj" />
+  <Project Path="BlueDragonFly.Storage.Demo/BlueDragonFly.Storage.Demo.csproj" />
+  <Project Path="BlueDragonFly.Storage.Tests/BlueDragonFly.Storage.Tests.csproj" />
+</Solution>
